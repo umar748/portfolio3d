@@ -1,0 +1,23 @@
+{
+  "name": "advanced-3d-portfolio",
+  "version": "1.0.0",
+  "description": "A 3D portfolio website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.58.3",
+    "@react-three/fiber": "^8.11.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.5.0",
+    "three": "^0.150.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^3.1.0",
+    "vite": "^4.1.4"
+  }
+}

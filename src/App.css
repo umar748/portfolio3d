@@ -1,0 +1,259 @@
+.overlay-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #020c1b;
+  overflow: hidden;
+}
+
+.star-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.overlay {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 8%;
+  pointer-events: auto;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.logo::first-letter {
+  color: var(--primary-color);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 5px;
+}
+
+.btn-download {
+  background-color: #e91e63;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.3s;
+  pointer-events: auto;
+}
+
+.btn-download:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8%;
+  flex: 1;
+  gap: 4rem;
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-right {
+  flex: 1.2;
+}
+
+.profile-container {
+  position: relative; /* Requirement 2 */
+  width: 450px;
+  height: 450px;
+  display: flex; /* Requirement 2 */
+  justify-content: center; /* Requirement 2, 5 */
+  align-items: center; /* Requirement 2, 5 */
+  margin: 0 auto;
+}
+
+.bubble-wrapper {
+  position: absolute; /* Requirement 3 */
+  top: 0;
+  left: 0;
+  width: 100%; /* Requirement 3 */
+  height: 100%; /* Requirement 3 */
+  z-index: 1; /* Requirement 3 */
+  border-radius: 50%;
+  overflow: hidden; /* Requirement 6 */
+  pointer-events: none;
+}
+
+.profile-pic {
+  position: relative; /* Requirement 4 */
+  width: 85%; /* Slightly smaller than bubble to show it behind */
+  height: 85%;
+  object-fit: cover;
+  border-radius: 50%;
+  z-index: 2; /* Requirement 4 */
+  border: 4px solid var(--primary-color);
+  box-shadow: 0 0 20px rgba(0, 210, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Responsive: Requirement 7 */
+@media (max-width: 1200px) {
+  .profile-container {
+    width: 380px;
+    height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .profile-container {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+  
+  .buttons {
+    justify-content: center;
+  }
+}
+
+.hero-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.hero-content h1 {
+  font-size: 4.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.hero-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.typing-text {
+  color: var(--primary-color);
+}
+
+.hero-content p {
+  color: var(--text-dim);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  max-width: 550px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  pointer-events: auto;
+}
+
+.icon {
+  width: 45px;
+  height: 45px;
+  border: 2px solid var(--primary-color);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.icon svg {
+  display: block;
+}
+
+.icon:hover {
+  background: var(--primary-color);
+  color: var(--bg-dark);
+  box-shadow: 0 0 15px var(--primary-color);
+}
+
+.buttons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 2.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s;
+  pointer-events: auto;
+}
+
+.btn-hire {
+  background-color: var(--primary-color);
+  color: var(--bg-dark);
+}
+
+.btn-contact {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 210, 255, 0.4);
+}

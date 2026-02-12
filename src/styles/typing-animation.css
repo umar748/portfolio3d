@@ -1,0 +1,82 @@
+.typing-container {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.typing-text {
+  color: #00CFFF;
+  font-weight: 700;
+  display: inline-block;
+  min-width: 150px;
+  position: relative;
+}
+
+.cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1.2em;
+  background-color: #00CFFF;
+  margin-left: 4px;
+  animation: blink 0.7s infinite;
+  vertical-align: middle;
+}
+
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .typing-container {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .typing-text {
+    min-width: 120px;
+  }
+
+  .cursor {
+    height: 1.1em;
+  }
+}
+
+@media (max-width: 768px) {
+  .typing-container {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .typing-text {
+    min-width: 100px;
+  }
+
+  .cursor {
+    width: 2px;
+    height: 1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .typing-container {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .typing-text {
+    min-width: 80px;
+  }
+
+  .cursor {
+    width: 2px;
+    height: 0.9em;
+  }
+}
